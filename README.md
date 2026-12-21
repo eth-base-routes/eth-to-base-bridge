@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[PASTE HERO IMAGE URL HERE AFTER UPLOAD]" width="640" alt="ETH to Base bridge quote screen with source network selected and destination address field">
+<img src="https://github.com/eth-base-routes/eth-to-base-bridge/blob/main/eth-to-base-bridge-quote-screen.jpg" width="640" alt="ETH to Base bridge quote screen with source network selected and destination address field">
 
 ###  Fast · Secure · No Signup
 
