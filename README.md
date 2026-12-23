@@ -90,8 +90,6 @@ You can bridge USDT from Ethereum to Base alongside ETH, and USDC and WBTC also 
 
 Rezentix asks for no account, email or document; your wallet signature is the only authorization.
 
-See also: [ETH to Base bridge guide.](https://github.com/eth-base-routes/eth-to-base-bridge-walkthrough
-)
 
 ---
 
