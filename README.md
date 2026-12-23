@@ -1,3 +1,6 @@
+# ETH to Base Bridge - Swap Ethereum on Base Network
+
+
 <div align="center">
 
 <img src="https://github.com/eth-base-routes/eth-to-base-bridge/blob/main/eth-to-base-bridge-quote-screen.jpg" width="640" alt="ETH to Base bridge quote screen with source network selected and destination address field">
@@ -9,8 +12,6 @@
 &nbsp;
 
 </div>
-
-# ETH to Base bridge
 
 This ETH to Base bridge moves ETH and stablecoins from Ethereum onto Base, landing tokens in your own wallet. The Ethereum to Base bridge lane signs inside MetaMask or any EVM wallet, with no account and no custody handoff anywhere in the flow.
 
